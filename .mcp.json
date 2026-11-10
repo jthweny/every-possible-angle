@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "every-possible-angle": {
+      "command": "node",
+      "args": ["dist/cli.js", "serve"],
+      "timeout": 330000
+    }
+  }
+}
